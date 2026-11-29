@@ -1,0 +1,97 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  background-color: #ffffff;
+  padding: 40px 20px;
+}
+
+/* Основной контейнер по ширине как на скриншоте */
+.todo-container {
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+/* Верхний блок с инпутом и кнопкой */
+.todo-form {
+  display: flex;
+  gap: 2px;
+  margin-bottom: 5px;
+}
+
+.todo-input {
+  flex: 1; /* Занимает всё свободное место */
+  height: 44px;
+  padding: 0 14px;
+  font-size: 16px;
+  border: 1px solid #ced4da;
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.todo-input:focus {
+  border-color: #26a69a;
+}
+
+.add-btn {
+  padding: 0 22px;
+  height: 44px;
+  background-color: #24a19c; /* Бирюзовый цвет кнопки */
+  color: #ffffff;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.add-btn:hover {
+  background-color: #1e8884;
+}
+
+/* Список и карточка задачи */
+.todo-list {
+  list-style: none;
+}
+
+.todo-item {
+  display: flex;
+  justify-content: space-between; /* Текст слева, кнопка справа */
+  align-items: center;
+  padding: 12px 16px;
+  border: 1px solid #dee2e6;
+  border-radius: 6px;
+  background-color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.todo-text {
+  font-size: 16px;
+  color: #212529;
+}
+
+/* Кнопка корзины */
+.delete-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 36px;
+  background-color: transparent;
+  color: #dc3545; /* Красный цвет иконки */
+  border: 1px solid #dc3545; /* Красная рамка */
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.2s;
+}
+
+.delete-btn:hover {
+  background-color: #dc3545;
+  color: #ffffff;
+}
